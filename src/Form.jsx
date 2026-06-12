@@ -24,6 +24,7 @@ function Form() {
         </label>
         <input
           type="text"
+          className="bg-white"
           {...register("name", {
             required: "this field is required",
             minLength: { value: 2, message: "name is too short" },
@@ -41,6 +42,7 @@ function Form() {
         </label>
         <input
           type="email"
+          className="bg-white"
           {...register("email", {
             required: "this field is required",
             pattern: {
@@ -58,7 +60,11 @@ function Form() {
         <label htmlFor="password" className="text-center">
           password
         </label>
-        <input type="password" {...register("password", { required: true })} />
+        <input
+          type="password"
+          className="bg-white"
+          {...register("password", { required: true })}
+        />
         {errors.password && (
           <span className="text-red-500 text-[12px] bg-yellow-500 rounded text-center">
             This field is required
@@ -70,6 +76,7 @@ function Form() {
         </label>
         <input
           type="tel"
+          className="bg-white"
           {...register("tel", {
             required: "this field is required",
             pattern: {
